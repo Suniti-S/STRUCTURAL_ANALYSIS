@@ -12,7 +12,7 @@ These scripts are suitable for structural engineering, earthquake engineering, r
 
 ---
 
-### ✔ Modal Analysis (`mode_analysis-noneng.py`)
+### Modal Analysis (`mode_analysis-noneng.py`)
 
 Computes dynamic characteristics of the structural model:
 
@@ -29,7 +29,7 @@ Computes dynamic characteristics of the structural model:
 
 ---
 
-### ✔ Pushover Analysis (`Pushover_noneng.py`)
+### Pushover Analysis (`Pushover_noneng.py`)
 
 Executes nonlinear static pushover analysis driven by modal-based lateral loading:
 
@@ -49,7 +49,7 @@ Executes nonlinear static pushover analysis driven by modal-based lateral loadin
 
 ---
 
-### ✔ RC Jacketed Fiber Section Generator (`conc_jacket.py`)
+### RC Jacketed Fiber Section Generator (`conc_jacket.py`)
 
 Generates jacketed RC fiber sections with detailed reinforcement modeling:
 
@@ -65,7 +65,7 @@ This fiber section can be assigned directly to nonlinear beam-column elements in
 
 ---
 
-### ✔ Steel Jacketing (Extension)
+### Steel Jacketing 
 
 The project also includes an analysis version where **steel plates** are added externally around columns/beams to:
 
@@ -78,7 +78,7 @@ Steel jacketing parameters (plate thickness, width, and yield strength) are inco
 
 ---
 
-### ✔ CFRP Strengthening (Extension)
+### CFRP Strengthening 
 
 A third retrofit configuration uses **Carbon Fiber Reinforced Polymer (CFRP)** wraps:
 
